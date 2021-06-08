@@ -1,8 +1,8 @@
 On this page you will learn to make a list view like the image below.
-* [Creating layout for listview items](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/_new#creating-layout-for-listview-items)
-* [Define model for list item](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/_new#define-model-for-list-item)
-* [Implement recyclerview adapter](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/_new#implement-recyclerview-adapter)
-* [Finally, enter the data into the listview](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/_new#finally-enter-the-data-into-the-listview)
+* [Creating layout for listview items](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/How-to-make-a-RecyclerView#creating-layout-for-listview-items)
+* [Define model for list item](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/How-to-make-a-RecyclerView#define-model-for-list-item)
+* [Implement recyclerview adapter](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/How-to-make-a-RecyclerView#implement-recyclerview-adapter)
+* [Finally, enter the data into the listview](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/wiki/How-to-make-a-RecyclerView#finally-enter-the-data-into-the-listview)
 
 ![Jagawana](https://github.com/Bobby-Anggunawan/Jagawana-AndroidApp/blob/master/wiki_assets/region_history.jpg)
 
